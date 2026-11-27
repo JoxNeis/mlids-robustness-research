@@ -3,3 +3,4 @@ data-pipeline/
 trained-models/
 predictions/
 __pycache__/
+.vscode/
