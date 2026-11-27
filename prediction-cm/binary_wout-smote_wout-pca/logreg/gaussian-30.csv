@@ -1,0 +1,3 @@
+experiment,classes,smote,pca,model,classifier,pca_components,pca_variance_percentage,smote_k_neighbors,param_logreg__C,param_logreg__penalty,scenario,noise_type,intensity,true_class,Attack,Benign
+binary_wout-smote_wout-pca,binary,wout-smote,wout-pca,logreg,LogisticRegression,,,,10.0,l1,gaussian-30,gaussian,0.3,Attack,186353,84048
+binary_wout-smote_wout-pca,binary,wout-smote,wout-pca,logreg,LogisticRegression,,,,10.0,l1,gaussian-30,gaussian,0.3,Benign,342394,1690290

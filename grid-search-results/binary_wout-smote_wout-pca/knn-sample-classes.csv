@@ -1,0 +1,3 @@
+class,full_rows,full_percentage,sample_rows,sample_percentage
+Benign,8130733,88.25915980729758,220648,88.2592
+Attack,1081606,11.740840192702418,29352,11.7408

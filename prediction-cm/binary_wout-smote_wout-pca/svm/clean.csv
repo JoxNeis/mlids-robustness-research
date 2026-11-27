@@ -1,0 +1,3 @@
+experiment,classes,smote,pca,model,classifier,pca_components,pca_variance_percentage,smote_k_neighbors,param_svm__kernel,param_svm__C,param_svm__gamma,param_svm,scenario,noise_type,intensity,true_class,Attack,Benign
+binary_wout-smote_wout-pca,binary,wout-smote,wout-pca,svm,RetrySVC,,,,rbf,10.0,0.1,RetrySVC,clean,clean,0.0,Attack,241223,29178
+binary_wout-smote_wout-pca,binary,wout-smote,wout-pca,svm,RetrySVC,,,,rbf,10.0,0.1,RetrySVC,clean,clean,0.0,Benign,2528,2030156
