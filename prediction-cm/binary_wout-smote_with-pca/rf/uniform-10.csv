@@ -1,0 +1,3 @@
+experiment,classes,smote,pca,model,classifier,pca_components,pca_variance_percentage,smote_k_neighbors,param_rf__n_estimators,param_rf__max_depth,param_rf__max_features,scenario,noise_type,intensity,true_class,Attack,Benign
+binary_wout-smote_with-pca,binary,wout-smote,with-pca,rf,LeakFreeRandomForestClassifier,25,95.3212890625,,300,16,sqrt,uniform-10,uniform,0.1,Attack,218741,51660
+binary_wout-smote_with-pca,binary,wout-smote,with-pca,rf,LeakFreeRandomForestClassifier,25,95.3212890625,,300,16,sqrt,uniform-10,uniform,0.1,Benign,1152,2031532

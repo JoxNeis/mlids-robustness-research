@@ -1,0 +1,18 @@
+finding,answer,value
+Highest clean F1-score (macro),XGBoost,0.968933085896477
+"Most robust model, all rows (mean retention)",KNN,0.9437003045624898
+"Least robust model, all rows (mean retention)",Logistic Regression,0.9074947443529576
+"Hardest scenario, all rows (mean retention)",gaussian-30,0.8799415817243037
+"Most damaging noise type, all rows (mean retention)",uniform,0.9192827734388584
+"Most robust model, noisy rows (mean retention)",Logistic Regression,0.6662299517555408
+"Least robust model, noisy rows (mean retention)",Random Forest,0.5061720929837147
+"Hardest scenario, noisy rows (mean retention)",uniform-10,0.5443540626374848
+"Most damaging noise type, noisy rows (mean retention)",uniform,0.5451634950615915
+Most unstable model on the noisy rows (mean flip rate),Logistic Regression,0.2838623264893064
+Model whose detected attacks turn Benign most often (mean evasion rate),Random Forest,0.9756020340439626
+Model with the most false alarms on the noisy rows (mean false alarm rate),Logistic Regression,0.26154617455659346
+Model with the most confident errors on the noisy rows,KNN,0.7615955194746507
+Attack most often predicted as Benign on the noisy rows,Attack,0.8139157601648349
+Attack with the largest F1-score drop on the noisy rows,Attack,0.6948529434702562
+Largest flip rate on the intact rows (0 means the clean baseline is valid),,0.0
+Largest accuracy mixture residual (0 means the populations add up),,1.1102230246251565e-16

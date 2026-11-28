@@ -1,0 +1,3 @@
+experiment,classes,smote,pca,model,classifier,pca_components,pca_variance_percentage,smote_k_neighbors,param_xgb__n_estimators,param_xgb__max_depth,param_xgb__learning_rate,param_xgb__colsample_bytree,scenario,noise_type,intensity,true_class,Attack,Benign
+binary_wout-smote_with-pca,binary,wout-smote,with-pca,xgb,XGBClassifier,25,95.3212890625,,200,8,0.1,0.6,uniform-10,uniform,0.1,Attack,219614,50787
+binary_wout-smote_with-pca,binary,wout-smote,with-pca,xgb,XGBClassifier,25,95.3212890625,,200,8,0.1,0.6,uniform-10,uniform,0.1,Benign,5214,2027470

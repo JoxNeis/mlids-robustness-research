@@ -1,0 +1,3 @@
+experiment,classes,smote,pca,model,classifier,pca_components,pca_variance_percentage,smote_k_neighbors,param_knn__n_neighbors,param_knn__metric,scenario,noise_type,intensity,true_class,Attack,Benign
+binary_wout-smote_with-pca,binary,wout-smote,with-pca,knn,KNeighborsClassifier,25,95.3212890625,,7,manhattan,gaussian-30,gaussian,0.3,Attack,185820,84581
+binary_wout-smote_with-pca,binary,wout-smote,with-pca,knn,KNeighborsClassifier,25,95.3212890625,,7,manhattan,gaussian-30,gaussian,0.3,Benign,20430,2012254
