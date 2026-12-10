@@ -84,6 +84,22 @@ def list_models() -> list[tuple[str, str]]:
     return found
 
 
+def split_experiment(experiment: str) -> tuple[str, str]:
+    """'binary_wout-smote_with-pca' -> ('binary', 'no SMOTE · PCA')."""
+    kind, _, rest = experiment.partition("_")
+    smote = "SMOTE" if "with-smote" in rest else "no SMOTE"
+    pca = "PCA" if "with-pca" in rest else "no PCA"
+    return kind, f"{smote} · {pca}"
+
+
+def read_classes(experiment: str) -> list[str]:
+    try:
+        with open(os.path.join(CACHE_DIR, experiment, "classes.json")) as file:
+            return json.load(file)
+    except OSError:
+        return []
+
+
 @dataclass
 class LoadedModel:
     experiment: str
@@ -150,7 +166,8 @@ def load_model(experiment: str, model_name: str) -> LoadedModel:
     if feature_names is None:
         raise ValueError(f"{experiment}/{model_name}: the pipeline does not record its input feature names")
 
-    with open(os.path.join(CACHE_DIR, experiment, "classes.json")) as file:
-        classes = json.load(file)  # LabelEncoder order: index i -> classes[i]
+    classes = read_classes(experiment)  # LabelEncoder order: index i -> classes[i]
+    if not classes:
+        raise FileNotFoundError(f"cache/{experiment}/classes.json is missing")
 
     return LoadedModel(experiment, model_name, preprocessing, classifier, feature_names, classes, steps)
